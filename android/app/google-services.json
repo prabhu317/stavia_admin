@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "265920659445",
+    "project_id": "stavia-living",
+    "storage_bucket": "stavia-living.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265920659445:android:a25ddd69b47c595547eabc",
+        "android_client_info": {
+          "package_name": "com.stavialiving.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOegWep4qthIa1C0XyXJxYPQ_h9LepRVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265920659445:android:63b66367b1dd6ff947eabc",
+        "android_client_info": {
+          "package_name": "com.stavialiving.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOegWep4qthIa1C0XyXJxYPQ_h9LepRVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
